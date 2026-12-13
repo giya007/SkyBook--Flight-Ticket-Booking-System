@@ -1,10 +1,8 @@
 import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.sql.Connection;
-import java.sql.DriverManager;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
-import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
 import javax.swing.*;
@@ -1153,15 +1151,6 @@ class SampleData{
   public static String generatePNR(){
     int number=1000+(int)(Math.random()*9000);
     return"PNR"+number;
-  }
-}
-
-class DBConnection{
-  private static final String URL="jdbc:mysql://localhost:3306/skybook";
-  private static final String USER="root";
-  private static final String PASSWORD="tiger";
-  public static Connection getConnection()throws SQLException{
-    return DriverManager.getConnection(URL,USER,PASSWORD);
   }
 }
 
