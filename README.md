@@ -84,16 +84,9 @@ In `MainFrame.java`, update `USER` and `PASSWORD` in the `DBConnection` class.
 
 ### 3. Compile and run
 
-**Windows**
 ```bash
-javac -cp "lib/*" MainFrame.java
-java -cp ".;lib/*" MainFrame
-```
-
-**Linux / macOS**
-```bash
-javac -cp "lib/*" MainFrame.java
-java -cp ".:lib/*" MainFrame
+javac MainFrame.java
+java MainFrame
 ```
 
 ## Future Improvements
